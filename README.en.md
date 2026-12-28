@@ -19,6 +19,8 @@ Use fictional records to check database initialization. Compare visible menus ac
 
 ## Usage notes
 
+Parsed the project file and confirmed the net6.0-windows target. Windows builds and database operations remain untested.
+
 The example includes fixed demo accounts, plaintext password handling and remembered logins. Use an isolated classroom environment and fictional identities only.
 
 ## Files and resources

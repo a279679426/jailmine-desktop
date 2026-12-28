@@ -19,6 +19,8 @@ dotnet run --project JailMineSystem/JailMineSystem.csproj
 
 ## 使用说明
 
+已解析项目文件并确认目标为 net6.0-windows。尚未在 Windows 中构建或操作数据库。
+
 项目包含固定演示账号、明文口令处理及记忆登录逻辑，仅供隔离环境中的课程练习。请勿录入真实身份信息。
 
 ## 相关文件
