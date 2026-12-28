@@ -1,17 +1,24 @@
-# jailmine-desktop
+# JailMine Desktop
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**WinForms coursework example for management with SQLite.**
+A C# and WinForms coursework application for role-based screens, point balances, spending records and spreadsheet exports backed by SQLite.
 
-Open the solution on Windows and use fictional data to explore the application.
+## Quick start
 
-## Getting started
+On Windows install the .NET 6 SDK and desktop development tools, or open the solution in Visual Studio.
 
-Use the .NET SDK documented in the repository, then open the solution on Windows.
+```powershell
+dotnet build JailMineSystem.sln
+dotnet run --project JailMineSystem/JailMineSystem.csproj
+```
 
-See the [project setup and source notes](README.md) for its configuration and runtime details.
+Use fictional records to check database initialization. Compare visible menus across demo roles and inspect exported columns.
 
-## Project entry point
+## Usage notes
 
-[JailMineSystem](JailMineSystem)
+The example includes fixed demo accounts, plaintext password handling and remembered logins. Use an isolated classroom environment and fictional identities only.
+
+## Files and resources
+
+[JailMineSystem.sln](JailMineSystem.sln) · [JailMineSystem/Utils/DatabaseManager.cs](JailMineSystem/Utils/DatabaseManager.cs) · [JailMineSystem/Utils/LogExporter.cs](JailMineSystem/Utils/LogExporter.cs) · [JailMineSystem/Views](JailMineSystem/Views)
