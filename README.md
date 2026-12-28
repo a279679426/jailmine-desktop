@@ -1,6 +1,8 @@
 # JailMine · 桌面管理系统
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/jailmine-desktop.html)
+
+## 怎么用 C# WinForms 和 SQLite 做多角色积分管理？
 
 用 C#、WinForms 和 SQLite 演示多角色桌面应用，从积分登记、消费记录到表格导出。
 

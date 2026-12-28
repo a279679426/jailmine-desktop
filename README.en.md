@@ -1,6 +1,8 @@
 # JailMine Desktop
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/jailmine-desktop.html)
+
+## How can I build a role-based points ledger with WinForms and SQLite?
 
 A C# and WinForms coursework application for role-based screens, point balances, spending records and spreadsheet exports backed by SQLite.
 
